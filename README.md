@@ -1,7 +1,7 @@
 # guilhermeservato
 *Estudante de Engenharia de Software*
 
-<p align="justify">Buscando aprimorar meu repertõrio digital. Atualmente focado em studos de backend e banco de dados. Experiente em hardware e montagem de computadores. No CEUB, sigo estudando competências técnicas para construir sistemas úteis, funcionais e eficientes. Residente da Asa Norte, busco oportunidades para aplicar meu conhecimento acadêmico na prática, colaborando com equipes para a entrega de soluções eficientes e práticas. Tenho um perfil organizado e estou sempre em busca de aprender novas tecnologias e aprendizados em prol de agregar no mercado tecnológico.</p>
+<p align="justify">Buscando aprimorar meu repertório digital. Atualmente focado em studos de backend e banco de dados. Experiente em hardware e montagem de computadores. No CEUB, sigo estudando competências técnicas para construir sistemas úteis, funcionais e eficientes. Residente da Asa Norte, busco oportunidades para aplicar meu conhecimento acadêmico na prática, colaborando com equipes para a entrega de soluções eficientes e práticas. Tenho um perfil organizado e estou sempre em busca de aprender novas tecnologias e aprendizados em prol de agregar no mercado tecnológico.</p>
 
 
 🔗 &nbsp;*Conecte-se comigo*
