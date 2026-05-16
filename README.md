@@ -21,7 +21,7 @@ servatoguilherme1@gmail.com
 
 ---
 ###  EXPERIÊNCIA PROFISSIONAL
-Buscando ativamente minha primeira oportunidade de estágio ou projetos para aplicar meus conhecimentos e contribuir com soluções na área de TI.
+Buscando ativamente minha primeira oportunidade de estágio
 
 ---
 ###  CURSOS
