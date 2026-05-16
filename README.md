@@ -28,6 +28,7 @@ Buscando ativamente minha primeira oportunidade de estágio ou projetos para apl
 - Pacote Office Avançado 365
 - Lógica de Programação
 - Educação financeira
+- Curso em Vídeo 
 
 ---
 ###  HABILIDADES
@@ -50,10 +51,10 @@ Competências Comportamentais:
 - Trabalho em Equipe
 
 ---
-### 🗣️ IDIOMAS
+###  IDIOMAS
 - Português: Nativo
 - Inglês: C2
 - Japonês: A2
 
 ---
-🖥️ Este portfólio documenta minhas habilidades e projetos desenvolvidos ao longo da minha joranada profissional.
+ Este portfólio documenta minhas habilidades e projetos desenvolvidos ao longo da minha joranada profissional.
