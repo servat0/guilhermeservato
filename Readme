@@ -1,0 +1,94 @@
+# PortfolioHUB - Implantação com GitHub e Google Gemini
+
+*Projeto desenvolvido para a disciplina de Implantação de Sistemas.*
+
+<p align="justify">
+O PortfolioHUB é uma plataforma destinada à organização, gerenciamento e apresentação de projetos de desenvolvimento de software. Este projeto demonstra a implantação de um ambiente utilizando GitHub para controle de versão e colaboração, além do Google Gemini como ferramenta de apoio durante o planejamento, implementação e validação das etapas do processo.
+</p>
+
+---
+
+##  Objetivo
+
+Implementar um ambiente de desenvolvimento utilizando boas práticas de versionamento, documentação e segurança, proporcionando uma plataforma centralizada para armazenamento e gerenciamento de projetos.
+
+---
+
+##  Tecnologias Utilizadas
+
+* Git
+* GitHub
+* Google Gemini
+* Markdown
+* Visual Studio Code
+
+---
+
+##  Funcionalidades Implementadas
+
+* Criação e configuração do repositório no GitHub;
+* Organização da estrutura do projeto;
+* Controle de versão utilizando Git;
+* Documentação do processo de implantação;
+* Aplicação de boas práticas de segurança;
+* Compartilhamento do projeto por meio do GitHub;
+* Utilização do Google Gemini como ferramenta de apoio durante o desenvolvimento.
+
+---
+
+##  Segurança
+
+Durante a implantação foram consideradas boas práticas de segurança, como:
+
+* Controle de acesso ao repositório;
+* Organização dos commits;
+* Gerenciamento de permissões dos colaboradores;
+* Versionamento seguro utilizando Git e GitHub.
+
+---
+
+##  Estrutura do Projeto
+
+```text
+PortfolioHUB/
+│
+├── README.md
+├── documentação/
+├── imagens/
+└── arquivos do projeto
+```
+
+---
+
+##  Processo de Implantação
+
+O desenvolvimento seguiu as seguintes etapas:
+
+1. Planejamento da implantação;
+2. Configuração do ambiente GitHub;
+3. Integração do PortfolioHUB;
+4. Implementação das práticas de segurança;
+5. Controle de versão e compartilhamento;
+6. Testes finais e validação do ambiente.
+
+---
+
+##  Uso do Google Gemini
+
+O Google Gemini foi utilizado como ferramenta de apoio para:
+
+* esclarecimento de dúvidas técnicas;
+* sugestões de boas práticas;
+* auxílio na documentação;
+* validação das etapas da implantação.
+
+---
+
+## 📌 Considerações Finais
+
+Este projeto permitiu aplicar conhecimentos relacionados ao Git, GitHub, controle de versão, documentação técnica e implantação de sistemas, reforçando a importância da organização e da colaboração durante o desenvolvimento de software.
+
+---
+
+**Desenvolvido por Guilherme Servato**
+*Engenharia de Software - Centro Universitário de Brasília (CEUB)*
